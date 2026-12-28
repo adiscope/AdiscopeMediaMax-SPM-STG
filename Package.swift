@@ -94,8 +94,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaMax",
-            url: "https://github.com/adiscope/AdiscopeMediaMax-SPM-STG/releases/download/5.7.0-rc.2/AdiscopeMediaMax.xcframework.zip",
-            checksum: "e38fc2957a8ac305046da43adbce42e44cc1210d5107d62f7fb1d82f239421c3"
+            url: "https://github.com/adiscope/AdiscopeMediaMax-SPM-STG/releases/download/5.7.0-rc.3/AdiscopeMediaMax.xcframework.zip",
+            checksum: "03fcd6d9fa2e979c93c180a3e710fb03ca5018606701523951fde741f8d46d21"
         ),
     ]
 )
